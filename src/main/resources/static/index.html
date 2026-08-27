@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AWS SBG Events</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <h1>AWS SBG Event Management</h1>
+    </header>
+    <nav>
+        <a href="/">Upcoming Events</a>
+        <a href="/admin.html">Admin Dashboard</a>
+    </nav>
+    <div class="container">
+        <h2>Upcoming Events</h2>
+        <div id="event-list" class="event-list">
+            <!-- Events will be loaded here dynamically -->
+            <p>Loading events...</p>
+        </div>
+    </div>
+
+    <!-- Registration Modal -->
+    <div id="regModal" class="modal">
+        <div class="modal-content">
+            <span class="close" id="closeRegModal">&times;</span>
+            <h2 id="regModalTitle">Register for Event</h2>
+            <form id="regForm">
+                <input type="hidden" id="regEventId">
+                <div>
+                    <label for="studentName">Full Name</label>
+                    <input type="text" id="studentName" required>
+                    <div id="err-studentName" class="error-msg"></div>
+                </div>
+                <div>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required>
+                    <div id="err-email" class="error-msg"></div>
+                </div>
+                <div>
+                    <label for="college">College / University</label>
+                    <input type="text" id="college" required>
+                    <div id="err-college" class="error-msg"></div>
+                </div>
+                <div>
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" required>
+                    <div id="err-phone" class="error-msg"></div>
+                </div>
+                <div id="reg-general-error" class="error-msg"></div>
+                <button type="submit" class="btn">Confirm Registration</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+</html>
